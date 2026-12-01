@@ -3,7 +3,7 @@ region: nyc
 static_sites:
   - name: web
     github:
-      repo: dikshithshetty/support-copilot-static
+      repo: dshetty-hub/support-copilot-static
       branch: main
       deploy_on_push: true
     index_document: index.html
